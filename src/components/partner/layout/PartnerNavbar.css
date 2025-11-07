@@ -1,0 +1,36 @@
+.partner-navbar {
+  width: 220px;
+  background: #0c334d;
+  color: white;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pn-title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.pn-sub { font-size: 12px; opacity: 0.9; margin-bottom: 12px; }
+
+.pn-links a {
+  display:block;
+  color: rgb(193, 104, 104);
+  text-decoration: none;
+  padding: 8px 6px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.pn-links a.active, .pn-links a:hover { background: rgba(201, 124, 124, 0.12); }
+
+.pn-logout {
+  background: white;
+  color: #f3510c;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}

@@ -1,0 +1,56 @@
+.restaurants-page {
+  padding: 20px 0;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1f1f1f;
+  margin-bottom: 8px;
+}
+
+.search-results-text {
+  color: #686b78;
+  font-size: 16px;
+}
+
+.restaurants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: #686b78;
+}
+
+.no-results h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .restaurants-page {
+    padding: 16px 0;
+  }
+  
+  .page-header h1 {
+    font-size: 24px;
+  }
+  
+  .restaurants-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .no-results {
+    padding: 40px 20px;
+  }
+}

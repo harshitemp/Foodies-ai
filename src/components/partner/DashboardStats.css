@@ -1,0 +1,8 @@
+/* src/components/partner/DashboardStats.css */
+.dashboard-stats .stat-card {
+  transition: transform 0.2s ease;
+}
+
+.dashboard-stats .stat-card:hover {
+  transform: translateY(-2px);
+}

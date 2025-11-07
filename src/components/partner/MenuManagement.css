@@ -1,0 +1,11 @@
+.mm { background:white; padding:18px; border-radius:8px; box-shadow: 0 6px 18px rgba(0,0,0,0.04); }
+.mm-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; }
+.mm-head input { padding:8px 10px; border-radius:6px; border:1px solid #ddd; margin-right:8px; }
+.btn { background:#ff7f50; color:white; padding:8px 12px; border:none; border-radius:6px; cursor:pointer; }
+.mm-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+.mm-card { border:1px solid #f0f0f0; padding:12px; border-radius:8px; background:#fff; }
+.mm-card-top { display:flex; justify-content:space-between; align-items:center; }
+.mm-price { color:#ff6f3f; font-weight:600; }
+.mm-actions { margin-top:12px; display:flex; gap:8px; }
+.mm-actions button { padding:6px 10px; border-radius:6px; border:1px solid #ddd; cursor:pointer; }
+.mm-actions .danger { background:#fff3f2; color:#c1361e; border-color:#ffc9c3; }

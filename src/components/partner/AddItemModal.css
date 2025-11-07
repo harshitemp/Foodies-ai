@@ -1,0 +1,12 @@
+.aim-backdrop {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.4);
+  display:flex; align-items:center; justify-content:center; z-index:50;
+}
+.aim-modal {
+  width: 420px; background: white; padding: 18px; border-radius:8px; box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+.aform input, .aform textarea { width:100%; margin:8px 0; padding:8px; border-radius:6px; border:1px solid #ddd; }
+.aform-actions { display:flex; justify-content:flex-end; gap:8px; }
+.aform-actions button { padding:8px 12px; border-radius:6px; border:none; cursor:pointer; }
+.aform-actions button:first-child { background:#f3f4f6; color:#333; }
+.aform-actions button:last-child { background:#ff7f50; color:white; }

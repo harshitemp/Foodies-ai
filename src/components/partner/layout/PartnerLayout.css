@@ -1,0 +1,49 @@
+/* src/components/partner/layout/PartnerLayout.css */
+.partner-layout {
+  position: relative;
+}
+
+/* Smooth transitions for dropdown */
+.origin-top-right {
+  transform-origin: top right;
+  transition: all 0.2s ease-out;
+}
+
+/* Profile dropdown styling */
+.w-48 {
+  width: 12rem;
+}
+
+/* Ensure dropdown appears above other content */
+.z-50 {
+  z-index: 50;
+}
+
+/* Mobile sidebar transitions */
+.transform {
+  transition: transform 0.3s ease-in-out;
+}
+
+.transition-transform {
+  transition-property: transform;
+}
+
+.duration-300 {
+  transition-duration: 300ms;
+}
+
+.ease-in-out {
+  transition-timing-function: ease-in-out;
+}
+
+/* Notification badge animation */
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.animate-ping {
+  animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+}

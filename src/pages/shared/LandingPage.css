@@ -1,0 +1,124 @@
+/* ========= GLOBAL STYLES ========= */
+.landing-page {
+  font-family: 'Inter', sans-serif;
+  position: relative;
+  overflow-x: hidden;
+  background: #fefbfb;
+}
+
+/* ========= HERO SECTION ========= */
+.hero-section {
+  position: relative;
+  text-align: center;
+  padding: 8rem 1rem;
+  min-height: 60vh;
+  display: flex;
+  background-color: #fefbfb;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ========= FOOD BACKGROUND ========= */
+.food-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* All floating food images */
+.floating-food {
+  position: absolute;
+  opacity: 0.95;
+  animation: drift 60s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Each drift item gets unique path & duration */
+.drift1 {
+  top: 20%;
+  left: 5%;
+  animation-duration: 55s;
+}
+
+.drift2 {
+  top: 12%;
+  right: 12%;
+  animation-duration: 70s;
+}
+
+.drift3 {
+  bottom: 10%;
+  right: 10%;
+  animation-duration: 65s;
+}
+
+.drift4 {
+  bottom: 20%;
+  left: 18%;
+  animation-duration: 50s;
+}
+
+.drift5 {
+  top: 35%;
+  left: 50%;
+  animation-duration: 75s;
+}
+
+/* Floating drift animation (random wandering) */
+@keyframes drift {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  20% {
+    transform: translate(80px, -40px) rotate(12deg);
+  }
+  40% {
+    transform: translate(160px, 60px) rotate(-15deg);
+  }
+  60% {
+    transform: translate(-100px, 40px) rotate(18deg);
+  }
+  80% {
+    transform: translate(-60px, -70px) rotate(-10deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+/* ========= HERO TEXT ========= */
+.hero-section h1 {
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.hero-section p {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  color: #4b5563;
+}
+
+/* ========= PORTALS SECTION ========= */
+.portals-section {
+  position: relative;
+  z-index: 10;
+}
+
+.portal-card {
+  transition: all 0.3s ease-in-out;
+}
+
+.portal-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ========= FOOTER ========= */
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  background: #000;
+  color: #fff;
+}

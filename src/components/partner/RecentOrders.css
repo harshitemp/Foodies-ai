@@ -1,0 +1,9 @@
+/* src/components/partner/RecentOrders.css */
+.recent-orders {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.filter-buttons button {
+  transition: all 0.2s ease;
+}

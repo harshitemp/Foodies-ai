@@ -1,0 +1,9 @@
+.landing-navbar {
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 640px) {
+  .landing-navbar {
+    padding: 0 1rem;
+  }
+}
